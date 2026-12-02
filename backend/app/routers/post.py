@@ -1,5 +1,7 @@
-from .. import models, schemas, oauth2
+from .. import schemas
 from fastapi import Body, FastAPI, Response, status, HTTPException, Depends, APIRouter
+from .. import models
+from .. import oauth2
 from ..database import get_db
 from sqlalchemy.orm import Session
 from sqlalchemy import or_, func
